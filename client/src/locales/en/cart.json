@@ -1,0 +1,71 @@
+{
+  "seoTitle": "Shopping Cart",
+  "heading": "Shopping Cart",
+  "servicesCount_one": "{{count}} service",
+  "servicesCount_other": "{{count}} services",
+  "unitsCount_one": "{{count}} unit",
+  "unitsCount_other": "{{count}} units",
+  "empty": {
+    "title": "Your cart is empty",
+    "description": "Browse the services and add what you need — you can order several services in a single order.",
+    "browse": "Browse services"
+  },
+  "previewError": "Couldn't update the cart — please try again",
+  "remove": "Remove ✕",
+  "removedLine": "{{reason}} — removed from your cart",
+  "reasons": {
+    "invalid_service": "Invalid service",
+    "max_lines": "You can't add more than {{max}} different services to a single cart",
+    "line_limit": "You've reached the maximum for this service in your cart",
+    "partial_add": "Only the available quantity was added"
+  },
+  "summary": {
+    "title": "Order Summary",
+    "loginPrompt": "Sign in with Discord to see the final price and complete your order.",
+    "loginWithDiscord": "Sign in with Discord",
+    "subtotal": "Subtotal",
+    "offerDiscount": "Offer discount",
+    "couponDiscount": "Coupon discount",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "viewUnpaidOrders": "View my unpaid orders"
+  },
+  "coupon": {
+    "label": "Discount code (optional)",
+    "apply": "Apply",
+    "remove": "Remove ✕",
+    "partial_one": "This coupon applies to only {{count}} of the services in your cart",
+    "partial_other": "This coupon applies to only {{count}} of the services in your cart"
+  },
+  "checkout": {
+    "seoTitle": "Checkout",
+    "loadError": "Couldn't load the cart — please try again",
+    "agreeRequired": "You must accept the Terms of Service and Refund Policy before submitting your order",
+    "submitError": "Couldn't submit the order — please try again",
+    "emptyDescription": "Add at least one service before checking out.",
+    "blockedTitle": "Checkout is not available right now",
+    "backToCart": "Back to cart",
+    "myOrders": "My orders",
+    "breadcrumbCart": "Cart",
+    "breadcrumbCheckout": "Checkout",
+    "noQuestions": "This service doesn't require any additional information.",
+    "selectPlaceholder": "— Select —",
+    "multiRequired": "Pick at least one option for “{{label}}” — service “{{service}}”",
+    "noteLabel": "Additional notes (optional)",
+    "yourOrder": "Your Order",
+    "submitting": "Submitting...",
+    "submitWithAmount": "Complete Order — {{amount}}"
+  },
+  "agree": {
+    "prefix": "I agree to the",
+    "comma": ",",
+    "and": "and",
+    "suffix": ".",
+    "terms": "Terms of Service",
+    "refund": "Refund Policy",
+    "privacy": "Privacy Policy",
+    "acceptableUse": "Acceptable Use Policy",
+    "support": "Service & Support Policy",
+    "cookies": "Cookie Policy"
+  }
+}

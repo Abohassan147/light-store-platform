@@ -1,0 +1,148 @@
+{
+  "brand": {
+    "logoAlt": "LIGHT STORE"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Our Work",
+    "contact": "Contact Us",
+    "adminPanel": "Admin Panel",
+    "myAccount": "My Account",
+    "myOrders": "My Orders",
+    "logout": "Log Out",
+    "login": "Log In",
+    "cart": "Cart",
+    "menu": "Menu"
+  },
+  "search": {
+    "placeholder": "Search for a game or service...",
+    "label": "Search the store",
+    "submit": "Search"
+  },
+  "categoryBar": {
+    "label": "Store sections",
+    "all": "All Sections",
+    "allInSection": "All {{section}} services",
+    "prev": "Previous sections",
+    "more": "More sections"
+  },
+  "currency": {
+    "label": "Display currency"
+  },
+  "cartBadge": {
+    "label": "Cart",
+    "withCount_one": "Cart — {{count}} item",
+    "withCount_other": "Cart — {{count}} items"
+  },
+  "auth": {
+    "loginTitle": "Log in first",
+    "loginMessage": "Log in with Discord or Google to complete your order and track your orders",
+    "loginWithDiscord": "Log in with Discord",
+    "loginWithGoogle": "Continue with Google",
+    "loginFirstOrder": "Log in with Discord first to complete your order"
+  },
+  "maintenance": {
+    "title": "Site Under Maintenance",
+    "message": "We're making a few improvements — we'll be back soon, better than ever. Thank you for your patience.",
+    "discordCta": "Follow us on Discord"
+  },
+  "footer": {
+    "tagline": "A professional digital services studio — development, design, and end-to-end solutions from idea to final delivery.",
+    "discordServer": "Discord Server",
+    "quickLinksTitle": "Quick Links",
+    "links": {
+      "categories": "Service Categories",
+      "portfolio": "Our Previous Work"
+    },
+    "policiesTitle": "Legal Policies",
+    "policies": {
+      "terms": "Terms of Service",
+      "refund": "Refund Policy",
+      "privacy": "Privacy Policy",
+      "acceptableUse": "Acceptable Use Policy",
+      "support": "Service & Support Policy",
+      "cookies": "Cookie Policy"
+    },
+    "followTitle": "Follow Us",
+    "social": {
+      "discord": "Discord",
+      "instagram": "Instagram",
+      "twitter": "Twitter",
+      "youtube": "YouTube",
+      "tiktok": "TikTok"
+    },
+    "comingSoon": "Coming soon on all platforms",
+    "responseTime": "Expected response time: {{time}}",
+    "responseTimeDefault": "24 - 48 hours",
+    "copyright": "© {{year}} {{siteName}} — All rights reserved",
+    "madeWith": "Made with passion"
+  },
+  "stock": {
+    "soldOut": "Out of stock",
+    "left_one": "Only 1 left in stock",
+    "left_other": "Only {{count}} left in stock"
+  },
+  "availability": {
+    "available": "Available",
+    "unavailable": "Currently unavailable"
+  },
+  "price": {
+    "onRequest": "Custom quote",
+    "startsFrom": "Starts from {{amount}}"
+  },
+  "order": {
+    "now": "Order Now"
+  },
+  "cartActions": {
+    "add": "Add to Cart",
+    "addMore": "Add more to cart",
+    "addFailed": "Could not add the service to the cart",
+    "added": "Added “{{title}}” to the cart ✔"
+  },
+  "sold": {
+    "count_one": "Sold once",
+    "count_other": "Sold {{count}} times"
+  },
+  "rating": {
+    "label": "Rating",
+    "starOf": "{{star}} out of 5",
+    "valueOf": "Rated {{rating}} out of 5"
+  },
+  "actions": {
+    "back": "Back",
+    "close": "Close",
+    "undo": "Undo",
+    "closeNotification": "Dismiss notification"
+  },
+  "quantity": {
+    "label": "Quantity",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity"
+  },
+  "loading": "Loading…",
+  "chat": {
+    "system": {
+      "orderReceived": "We've received your order {{orderNumber}} — {{label}}.\nOur team will follow up with you here to coordinate the details and delivery. Write a message any time.",
+      "orderReceivedAmount": "We've received your order {{orderNumber}} — {{label}} for {{amount}} {{currency}}.\nOur team will follow up with you here to coordinate the details and delivery. Write a message any time.",
+      "paymentConfirmed": "✅ Payment confirmed for order {{orderNumber}} via Stripe — our team will start working on your order.",
+      "generic": "System message"
+    },
+    "orderConversation": "Order {{number}}",
+    "supportConversation": "Support conversation",
+    "closed": "Closed",
+    "team": "Support Team",
+    "loadFailed": "Could not load the conversation",
+    "sendFailed": "Could not send the message",
+    "openFailed": "Could not open the conversation",
+    "conversation": "Conversation",
+    "yourConversations": "Your conversations",
+    "empty": "No conversations yet — start a chat with our team and we'll get back to you as soon as possible.",
+    "newSupport": "New support conversation",
+    "closedNotice": "This conversation is closed — open a new support conversation if you need help.",
+    "inputPlaceholder": "Type your message…",
+    "send": "Send",
+    "openWidget": "Open chat",
+    "closeWidget": "Close chat"
+  }
+}

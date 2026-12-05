@@ -1,0 +1,83 @@
+{
+  "seoTitle": "سلة الشراء",
+  "heading": "سلة الشراء",
+  "servicesCount_zero": "{{count}} خدمات",
+  "servicesCount_one": "{{count}} خدمات",
+  "servicesCount_two": "{{count}} خدمات",
+  "servicesCount_few": "{{count}} خدمات",
+  "servicesCount_many": "{{count}} خدمات",
+  "servicesCount_other": "{{count}} خدمات",
+  "unitsCount_zero": "{{count}} قطعة",
+  "unitsCount_one": "{{count}} قطعة",
+  "unitsCount_two": "{{count}} قطعة",
+  "unitsCount_few": "{{count}} قطعة",
+  "unitsCount_many": "{{count}} قطعة",
+  "unitsCount_other": "{{count}} قطعة",
+  "empty": {
+    "title": "سلتك فارغة",
+    "description": "تصفّح الخدمات وأضف ما تحتاجه — يمكنك طلب عدة خدمات بطلب واحد.",
+    "browse": "تصفّح الخدمات"
+  },
+  "previewError": "تعذر تحديث السلة — حاول مجدداً",
+  "remove": "إزالة ✕",
+  "removedLine": "{{reason}} — أُزيلت من سلتك",
+  "reasons": {
+    "invalid_service": "خدمة غير صالحة",
+    "max_lines": "لا يمكن إضافة أكثر من {{max}} خدمات مختلفة في سلة واحدة",
+    "line_limit": "وصلت للحد الأقصى لهذه الخدمة في السلة",
+    "partial_add": "أُضيفت الكمية المتاحة فقط"
+  },
+  "summary": {
+    "title": "ملخص الطلب",
+    "loginPrompt": "سجّل دخول بديسكورد لعرض السعر النهائي وإتمام الطلب.",
+    "loginWithDiscord": "تسجيل الدخول عبر ديسكورد",
+    "subtotal": "المجموع",
+    "offerDiscount": "خصم العروض",
+    "couponDiscount": "خصم الكوبون",
+    "total": "الإجمالي",
+    "checkout": "متابعة إتمام الطلب",
+    "viewUnpaidOrders": "عرض طلباتي غير المدفوعة"
+  },
+  "coupon": {
+    "label": "كود خصم (اختياري)",
+    "apply": "تطبيق",
+    "remove": "إزالة ✕",
+    "partial_zero": "هذا الكوبون ينطبق على {{count}} من خدمات سلتك فقط",
+    "partial_one": "هذا الكوبون ينطبق على {{count}} من خدمات سلتك فقط",
+    "partial_two": "هذا الكوبون ينطبق على {{count}} من خدمات سلتك فقط",
+    "partial_few": "هذا الكوبون ينطبق على {{count}} من خدمات سلتك فقط",
+    "partial_many": "هذا الكوبون ينطبق على {{count}} من خدمات سلتك فقط",
+    "partial_other": "هذا الكوبون ينطبق على {{count}} من خدمات سلتك فقط"
+  },
+  "checkout": {
+    "seoTitle": "إتمام الطلب",
+    "loadError": "تعذر تحميل السلة — حاول مجدداً",
+    "agreeRequired": "يجب الموافقة على شروط الخدمة وسياسة الاسترجاع قبل إرسال الطلب",
+    "submitError": "تعذر إرسال الطلب — حاول مجدداً",
+    "emptyDescription": "أضف خدمة واحدة على الأقل قبل إتمام الطلب.",
+    "blockedTitle": "تعذر إتمام الطلب حالياً",
+    "backToCart": "العودة للسلة",
+    "myOrders": "طلباتي",
+    "breadcrumbCart": "السلة",
+    "breadcrumbCheckout": "إتمام الطلب",
+    "noQuestions": "لا تتطلب هذه الخدمة معلومات إضافية.",
+    "selectPlaceholder": "— اختر —",
+    "multiRequired": "اختر خياراً واحداً على الأقل في «{{label}}» — خدمة «{{service}}»",
+    "noteLabel": "ملاحظات إضافية (اختياري)",
+    "yourOrder": "طلبك",
+    "submitting": "جارٍ الإرسال...",
+    "submitWithAmount": "إتمام الطلب — {{amount}}"
+  },
+  "agree": {
+    "prefix": "أوافق على",
+    "comma": "،",
+    "and": "و",
+    "suffix": ".",
+    "terms": "شروط الخدمة",
+    "refund": "سياسة الاسترجاع",
+    "privacy": "سياسة الخصوصية",
+    "acceptableUse": "سياسة الاستخدام المقبول",
+    "support": "سياسة الخدمة والدعم",
+    "cookies": "سياسة ملفات تعريف الارتباط"
+  }
+}

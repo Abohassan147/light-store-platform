@@ -1,0 +1,146 @@
+{
+  "myAccount": "My account",
+  "customerBadge": "{{siteName}} customer",
+  "ordersSummary_one": "{{count}} order — {{active}} active",
+  "ordersSummary_other": "{{count}} orders — {{active}} active",
+  "noOrdersYet": "No orders yet",
+  "latestOrder": "Latest order",
+  "details": "Details",
+  "logout": "Sign out",
+  "linkResult": {
+    "discord_ok": "Discord account linked successfully",
+    "google_ok": "Google account linked successfully",
+    "discord_taken": "This Discord account is already linked to another account",
+    "google_taken": "This Google account is already linked to another account",
+    "discord_failed": "Couldn't link your Discord account — please try again",
+    "google_failed": "Couldn't link your Google account — please try again"
+  },
+  "providers": {
+    "title": "Sign-in methods",
+    "discordLinked": "Discord linked",
+    "googleLinked": "Google linked",
+    "linkDiscord": "Link Discord account",
+    "linkGoogle": "Link Google account",
+    "discordHint": "Linking Discord lets you open tickets on our server and track your orders there too"
+  },
+  "adminPanel": {
+    "title": "Admin panel",
+    "description": "Manage services, orders, portfolio, and media"
+  },
+  "quickActions": {
+    "orders": "My orders",
+    "ordersDesc": "Track your order status",
+    "services": "Services",
+    "servicesDesc": "Order a new service",
+    "support": "Support",
+    "supportDesc": "Get in touch with the team"
+  },
+  "myOrders": {
+    "title": "My orders",
+    "emptyTitle": "No orders yet",
+    "emptyDescription": "Browse our services and order what fits your project — your orders will show up here",
+    "browseServices": "Browse services",
+    "payment": "Payment:"
+  },
+  "orderStatus": {
+    "quote_requested": "Awaiting quote",
+    "pending_payment": "Awaiting payment",
+    "paid": "Paid",
+    "in_progress": "In progress",
+    "delivered": "Delivered",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "refunded": "Refunded",
+    "payment_failed": "Payment failed",
+    "abandoned": "Temporarily closed"
+  },
+  "paymentStatus": {
+    "not_required": "Not required",
+    "pending": "Awaiting payment",
+    "paid": "Paid",
+    "failed": "Payment failed",
+    "cancelled": "Cancelled",
+    "refunded": "Refunded"
+  },
+  "orderProgress": {
+    "aria": "Order stages",
+    "received": "Order received",
+    "payment": "Quote & payment",
+    "in_progress": "In progress",
+    "delivered": "Delivery",
+    "completed": "Completed"
+  },
+  "copyMessage": "Order number: {{orderNumber}} - Service: {{service}}",
+  "orderDetails": {
+    "notFoundTitle": "Order not found",
+    "priceType": {
+      "fixed": "Fixed price",
+      "starts_from": "Starts from (final price after review)",
+      "quote": "Custom quote"
+    },
+    "fields": {
+      "paymentStatus": "Payment status",
+      "amount": "Amount",
+      "priceType": "Pricing type",
+      "createdAt": "Order date"
+    },
+    "priceNote": "📝 A note from the team about the price",
+    "discount": {
+      "title": "🎉 You got a discount",
+      "basePrice": "Original price",
+      "serviceDiscount": "Offer discount ({{percent}}%)",
+      "coupon": "Coupon",
+      "manualDiscount": "Special discount from the team",
+      "total": "Total"
+    },
+    "payment": {
+      "pendingNotice": "💳 Your order is awaiting payment — you can complete it now with the button below. If you just paid, the confirmation will arrive within moments; if the order stays pending, contact us with your order number.",
+      "cancelledNotice": "✖ The payment for this order was cancelled.",
+      "failedNotice": "✖ The payment for this order failed.",
+      "preparing": "Preparing the payment page...",
+      "payNow": "💳 Pay now",
+      "retry": "💳 Retry payment",
+      "retryError": "Couldn't start the payment session — please try again"
+    },
+    "reopen": {
+      "notice": "💤 This order's ticket was temporarily closed due to no reply — everything is saved, and you can reopen it any time.",
+      "button": "🔓 Reopen order",
+      "reopening": "Reopening the ticket...",
+      "success": "Your ticket was reopened ✔",
+      "error": "Couldn't reopen the ticket — please try again"
+    },
+    "yourOrderDetails": "Your order details",
+    "yourNotes": "Your notes",
+    "policyConsent": "The Terms of Service and Refund Policy were accepted when this order was placed.",
+    "chat": {
+      "title": "Order conversation",
+      "description": "Our team handles your order through an on-site conversation — coordination and delivery happen there.",
+      "open": "Open the order conversation"
+    },
+    "review": {
+      "title": "Your order is complete — rate your experience",
+      "subtitle": "Your feedback helps other buyers and improves our services. Reviews appear publicly after moderation.",
+      "status": {
+        "pending": "Your review is awaiting moderation",
+        "approved": "Your review was approved — thank you!",
+        "rejected": "Your review was not approved"
+      },
+      "removed": "The products in this order are no longer listed in the store — reviews are only available for listed products"
+    },
+    "help": {
+      "title": "Need help with your order?",
+      "description": "Copy your order number and send it to us in a Discord ticket — the team will get back to you as soon as possible.",
+      "copy": "Copy",
+      "copied": "Copied ✔",
+      "openTicket": "Open a ticket on Discord"
+    }
+  },
+  "login": {
+    "seoTitle": "Sign in | {{siteName}}",
+    "title": "Sign in",
+    "subtitle": "Sign in to place orders, track them, and reach our team",
+    "withDiscord": "Continue with Discord",
+    "withGoogle": "Continue with Google",
+    "autoCreate": "Signing in creates your account automatically on your first visit — no passwords needed."
+  }
+}

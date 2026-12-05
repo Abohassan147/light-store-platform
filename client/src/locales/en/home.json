@@ -1,0 +1,125 @@
+{
+  "rail": {
+    "rightAria": "Right column ads",
+    "leftAria": "Left column ads"
+  },
+  "loadingRow": {
+    "kicker": "Loading",
+    "title": "Discover our services"
+  },
+  "featured": {
+    "kicker": "Store picks",
+    "title": "⭐ Featured products"
+  },
+  "catalog": {
+    "kickerFallback": "Shop by category"
+  },
+  "deals": {
+    "kicker": "Limited time",
+    "title": "🔥 Deals & discounts"
+  },
+  "idea": {
+    "title": "Got an idea but not sure where to start?",
+    "text": "Pick the right field and get a service tailored to your project — our team is with you from the idea to the final delivery.",
+    "cta": "Start your order"
+  },
+  "why": {
+    "kicker": "Our promise to you",
+    "title": "Why <gold>{{siteName}}</gold>?",
+    "items": {
+      "quality": {
+        "title": "Professional execution",
+        "text": "Every service goes through a careful review before delivery, so it truly fits your project."
+      },
+      "support": {
+        "title": "Direct follow-up",
+        "text": "One Discord ticket connects you straight to the team — no middlemen."
+      },
+      "payment": {
+        "title": "Secure payment",
+        "text": "Orders documented with a tracking number and protected online payment where available."
+      },
+      "delivery": {
+        "title": "Organized delivery",
+        "text": "Clear timelines and full commitment from the first message to handover."
+      }
+    }
+  },
+  "cta": {
+    "kicker": "You're one step away",
+    "title": "Ready to start your project?",
+    "text": "Browse the services and order directly, or open a Discord ticket and our team will reach out to discuss your request and deliver it at the highest quality.",
+    "openTicket": "Open a ticket now",
+    "joinDiscord": "Join our Discord",
+    "browseServices": "Browse services",
+    "contact": "Contact us"
+  },
+  "hero": {
+    "carouselAria": "Store promotions",
+    "prevAria": "Previous ad",
+    "nextAria": "Next ad",
+    "dotAria": "Ad {{num}}",
+    "fallback": {
+      "badge": "A digital services store with premium standards",
+      "title1": "All your digital services in one place",
+      "title2": "with quality worthy of your project",
+      "text": "{{siteName}} — games, subscriptions, development and design: from the idea to the final delivery.",
+      "cta": "Browse services"
+    }
+  },
+  "carousel": {
+    "empty": "No services in this section right now",
+    "seeAll": "View all",
+    "navAria": "Browse services",
+    "prevAria": "Previous service",
+    "nextAria": "Next service",
+    "browseAll": "Browse all services"
+  },
+  "tile": {
+    "featuredBadge": "★ Featured",
+    "newBadge": "New",
+    "outOfStock": "Out of stock",
+    "unavailable": "Currently unavailable",
+    "details": "Details"
+  },
+  "counts": {
+    "services_one": "{{count}} service",
+    "services_other": "{{count}} services",
+    "servicesAvailable_one": "{{count}} service available",
+    "servicesAvailable_other": "{{count}} services available"
+  },
+  "worlds": {
+    "kicker": "Where do you start?",
+    "title": "Choose <gold>your world</gold>",
+    "customServices": "Custom services on request",
+    "explore": "Explore the category"
+  },
+  "how": {
+    "kicker": "Your order journey",
+    "title": "How <gold>we work</gold>",
+    "steps": {
+      "choose": {
+        "title": "Choose a service",
+        "text": "Browse the categories and pick what fits your project"
+      },
+      "details": {
+        "title": "Send the details",
+        "text": "Complete the order form and get a tracking number"
+      },
+      "execute": {
+        "title": "We start working",
+        "text": "Our team contacts you and gets to work right away"
+      },
+      "deliver": {
+        "title": "Receive your project",
+        "text": "Organized delivery with support and revisions after handover"
+      }
+    }
+  },
+  "portfolio": {
+    "kicker": "From our archive",
+    "title": "Real <gold>projects</gold>",
+    "all": "All projects",
+    "view": "View details"
+  }
+}

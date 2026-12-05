@@ -1,0 +1,326 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-night text-neutral-200 font-sans antialiased;
+  }
+  /* English tree (/en): Latin-first font stack. Tajawal stays for any Arabic
+     content (admin-entered text without an English variant falls back). */
+  html[lang='en'] body {
+    font-family: Inter, Tajawal, system-ui, sans-serif;
+  }
+  ::selection {
+    @apply bg-gold/30 text-white;
+  }
+}
+
+@layer utilities {
+  /* Directional icons (Arrow/Chevron used as "next"/"back") are drawn for
+     the RTL default; mirror them on the LTR (English) tree. Applied inside
+     components/icons.jsx so all consumers flip at once. */
+  [dir='ltr'] .flip-for-ltr {
+    transform: scaleX(-1);
+  }
+  /* The ticker keyframe is direction-specific (see tailwind.config.js):
+     swap to the LTR twin when the page is LTR. */
+  [dir='ltr'] .animate-marquee {
+    animation-name: marquee-ltr;
+  }
+}
+
+@layer components {
+  /* Storefront content column: wide enough for a real marketplace feel on
+     desktop (1440px cap ≈ 1360px of content at lg padding) while leaving
+     ~230px of outer space per side on 1920px screens for the hero side-ad
+     rails. Horizontal padding stays in the safe 24–40px range. */
+  .container-page {
+    @apply mx-auto w-full max-w-[1440px] px-6 lg:px-10;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-l from-gold-dark via-gold to-gold-light px-6 py-3 font-bold text-night transition hover:shadow-gold-lg hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:shadow-none;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-gold/40 px-6 py-3 font-bold text-gold transition hover:bg-gold/10 hover:border-gold;
+  }
+  .card {
+    @apply rounded-2xl border border-white/5 bg-card p-6 transition;
+  }
+  .card-hover {
+    @apply hover:border-gold/30 hover:shadow-gold;
+  }
+  /* Premium card: lifts up with a soft gold aura + reveals a top accent line */
+  .card-premium {
+    @apply relative overflow-hidden rounded-2xl border border-white/5 bg-gradient-to-b from-card to-coal p-6 transition-all duration-300;
+  }
+  .card-premium::before {
+    content: '';
+    @apply pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-l from-transparent via-gold/60 to-transparent opacity-0 transition-opacity duration-300;
+  }
+  .card-premium:hover {
+    @apply -translate-y-1 border-gold/25 shadow-card-up;
+  }
+  .card-premium:hover::before {
+    @apply opacity-100;
+  }
+  .input {
+    @apply w-full rounded-xl border border-white/10 bg-coal px-4 py-3 text-neutral-200 placeholder-neutral-500 outline-none transition focus:border-gold/50 focus:shadow-gold;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-neutral-400;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold;
+  }
+  .section-title {
+    @apply text-2xl font-extrabold text-white sm:text-3xl;
+  }
+  /* Small gold kicker line above section titles */
+  .section-kicker {
+    @apply mb-3 inline-flex items-center gap-2 text-xs font-bold tracking-widest text-gold;
+  }
+  .section-kicker::before {
+    content: '';
+    @apply h-px w-8 bg-gradient-to-l from-gold to-transparent;
+  }
+  .gold-text {
+    @apply bg-gradient-to-l from-gold-dark via-gold to-gold-light bg-clip-text text-transparent;
+  }
+  /* Icon tile used across cards */
+  .icon-tile {
+    @apply flex items-center justify-center rounded-2xl border border-gold/20 bg-gradient-to-b from-gold/10 to-transparent text-gold transition duration-300;
+  }
+
+  /* ---------------------------------------------------------------------
+     ADMIN PANEL
+     Every class below was a literal string repeated across the admin pages
+     (action buttons ~40×, notice boxes ~25×, `!py-2 text-sm` input overrides
+     ~30×). They are named here so a restyle is one edit instead of twelve,
+     and so a new admin page inherits the panel's look by default.
+     The page is permanently RTL — all spacing uses logical properties.
+     --------------------------------------------------------------------- */
+
+  /* Secondary/tertiary buttons. .btn-gold and .btn-outline above stay the
+     storefront's large CTAs; these are the compact row actions. */
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-white/10 px-3 py-1.5 text-xs font-bold text-neutral-300 transition hover:border-gold/40 hover:text-gold disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-white/10 disabled:hover:text-neutral-300;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-red-500/30 px-3 py-1.5 text-xs font-bold text-red-400 transition hover:bg-red-500/10 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  /* Full-size solid action for drawer footers and dialogs */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-l from-gold-dark via-gold to-gold-light px-5 py-2.5 text-sm font-bold text-night transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  .btn-quiet {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 px-5 py-2.5 text-sm font-bold text-neutral-300 transition hover:bg-white/5 hover:text-white disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  /* Compact form control — replaces the `!py-2 text-sm` override pattern */
+  .input-sm {
+    @apply w-full rounded-lg border border-white/10 bg-coal px-3 py-2 text-sm text-neutral-200 placeholder-neutral-500 outline-none transition focus:border-gold/50;
+  }
+
+  /* Neutral inner surface: form sections, upload fields, filter bars */
+  .panel {
+    @apply rounded-xl border border-white/10 bg-coal/60 p-4;
+  }
+
+  /* Inline notices. Tone carries the meaning — never colour alone; callers
+     pair these with an icon or a word. */
+  .alert {
+    @apply rounded-xl border px-4 py-2.5 text-sm;
+  }
+  .alert-ok {
+    @apply alert border-emerald-500/30 bg-emerald-500/10 text-emerald-300;
+  }
+  .alert-warn {
+    @apply alert border-amber-500/30 bg-amber-500/10 text-amber-300;
+  }
+  .alert-error {
+    @apply alert border-red-500/30 bg-red-500/10 text-red-300;
+  }
+  .alert-info {
+    @apply alert border-gold/25 bg-gold/5 text-gold-light;
+  }
+
+  /* Status pills (build on the storefront .badge) */
+  .badge-ok {
+    @apply badge bg-emerald-500/10 text-emerald-300 ring-1 ring-emerald-500/30;
+  }
+  .badge-warn {
+    @apply badge bg-amber-500/10 text-amber-400 ring-1 ring-amber-500/30;
+  }
+  .badge-danger {
+    @apply badge bg-red-500/10 text-red-400 ring-1 ring-red-500/30;
+  }
+  .badge-muted {
+    @apply badge bg-white/5 text-neutral-400 ring-1 ring-white/10;
+  }
+  .badge-gold {
+    @apply badge bg-gold/10 text-gold ring-1 ring-gold/30;
+  }
+
+  /* Admin data table. The wrapper scrolls on its own so a wide table never
+     makes the PAGE scroll sideways. */
+  .table-wrap {
+    @apply -mx-1 overflow-x-auto px-1;
+  }
+  .table-admin {
+    @apply w-full min-w-[640px] border-collapse text-sm;
+  }
+  .table-admin th {
+    @apply border-b border-white/10 px-3 py-2.5 text-start text-xs font-bold text-neutral-400;
+  }
+  .table-admin td {
+    @apply border-b border-white/5 px-3 py-2.5 align-middle text-neutral-300;
+  }
+  .table-admin tbody tr {
+    @apply transition hover:bg-white/[0.03];
+  }
+
+  /* Tab pills — shared by the page-level tabs and the drawer's */
+  .tabs-bar {
+    @apply flex flex-wrap gap-1.5 border-b border-white/5 pb-2;
+  }
+  .tab {
+    @apply relative inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-bold text-neutral-400 transition hover:bg-white/5 hover:text-white;
+  }
+  .tab-active {
+    @apply bg-gold/10 text-gold hover:bg-gold/10 hover:text-gold;
+  }
+
+  /* Sticky search/filter strip. Negative inline margins let it bleed to the
+     edges of <main>'s padding so the blur covers the full width. */
+  .admin-toolbar {
+    @apply sticky top-0 z-20 -mx-4 mb-4 flex flex-wrap items-center gap-2 border-b border-white/5 bg-night/85 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8;
+  }
+
+  /* Side drawer. `end-0` is the LEFT edge in RTL — deliberately away from the
+     right-hand sidebar. The enter/exit slide is animated in JS (framer-motion)
+     rather than with translate-x, which is not direction-aware in Tailwind 3. */
+  .drawer-backdrop {
+    @apply fixed inset-0 z-40 bg-night/70 backdrop-blur-sm;
+  }
+  .drawer-panel {
+    @apply fixed inset-y-0 end-0 z-50 flex w-full max-w-2xl flex-col border-s border-white/10 bg-coal shadow-2xl;
+  }
+
+  /* Dashboard KPI tile */
+  .stat-tile {
+    @apply rounded-2xl border border-white/5 bg-card p-5 transition;
+  }
+
+  /* Small helper line under a field */
+  .field-hint {
+    @apply mt-1.5 text-[11px] leading-relaxed text-neutral-500;
+  }
+}
+
+@layer utilities {
+  /* Product carousel track: the track itself is the size container, so card
+     widths adapt to the REAL track width (the homepage main column shrinks
+     when ad rails are live — viewport media queries can't see that). Widths
+     divide the content box exactly: N complete cards + (N-1) 1rem gaps fill
+     the viewport with no partial card at either edge, and the max scroll
+     position always lands on a snap point. Cards stay in the 230–350px range
+     at every size. cqw = 1% of the track's content-box width. */
+  .card-track {
+    container-type: inline-size;
+  }
+  .card-track > * {
+    width: 100cqw; /* 1 complete card */
+  }
+  @container (min-width: 480px) {
+    .card-track > * {
+      width: calc((100cqw - 1rem) / 2);
+    }
+  }
+  @container (min-width: 720px) {
+    .card-track > * {
+      width: calc((100cqw - 2rem) / 3);
+    }
+  }
+  @container (min-width: 960px) {
+    .card-track > * {
+      width: calc((100cqw - 3rem) / 4);
+    }
+  }
+  @container (min-width: 1200px) {
+    .card-track > * {
+      width: calc((100cqw - 4rem) / 5);
+    }
+  }
+  /* Hidden scrollbar for carousels/rails (keyboard + drag still scroll) */
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  /* Pause any animation while hovered (ticker marquee) */
+  .pause-on-hover:hover .animate-marquee {
+    animation-play-state: paused;
+  }
+  /* Subtle gold blueprint grid */
+  .bg-grid-gold {
+    background-image:
+      linear-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 30%, transparent 75%);
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 30%, transparent 75%);
+  }
+  /* Animated gold shimmer for hero headline accents */
+  .text-shimmer {
+    background: linear-gradient(
+      100deg,
+      #a8862a 20%,
+      #e8c96a 40%,
+      #fff3c4 50%,
+      #e8c96a 60%,
+      #a8862a 80%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 6s linear infinite;
+  }
+}
+
+/* Users who prefer reduced motion get a calm page: no shimmer, floating
+   particles or progress fills (autoplay is disabled in JS too). The ticker
+   marquee is deliberately NOT in this list — frozen, it shows the duplicated
+   strip and reads as broken (Windows sets reduce whenever "animation effects"
+   is off, which is common); it keeps its slow 40s scroll and pauses on hover. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-shimmer,
+  .animate-float,
+  .animate-float-slow,
+  .animate-beam,
+  .animate-dot-fill,
+  .text-shimmer {
+    animation: none !important;
+  }
+}
+
+/* Thin gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}

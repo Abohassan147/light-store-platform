@@ -1,0 +1,22 @@
+{
+  "titles": {
+    "terms": "Terms of Service",
+    "refund": "Refund Policy",
+    "privacy": "Privacy Policy",
+    "acceptable-use": "Acceptable Use Policy",
+    "support": "Service & Support Policy",
+    "cookies": "Cookie Policy"
+  },
+  "unavailable": {
+    "title": "This policy is currently unavailable",
+    "description": "Please try again later or contact us",
+    "contact": "Contact us"
+  },
+  "version": "Version",
+  "lastUpdated": "Last updated:",
+  "notFound": {
+    "title": "Page not found",
+    "description": "It looks like you followed a broken link or the page has moved",
+    "backHome": "Back to home"
+  }
+}

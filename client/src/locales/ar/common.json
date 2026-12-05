@@ -1,0 +1,159 @@
+{
+  "brand": {
+    "logoAlt": "LIGHT STORE - متجر الضوء"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "services": "الخدمات",
+    "portfolio": "أعمالنا",
+    "contact": "تواصل معنا",
+    "adminPanel": "لوحة التحكم",
+    "myAccount": "حسابي",
+    "myOrders": "طلباتي",
+    "logout": "تسجيل الخروج",
+    "login": "تسجيل الدخول",
+    "cart": "السلة",
+    "menu": "القائمة"
+  },
+  "search": {
+    "placeholder": "ابحث عن لعبة أو خدمة...",
+    "label": "البحث في المتجر",
+    "submit": "بحث"
+  },
+  "categoryBar": {
+    "label": "أقسام المتجر",
+    "all": "جميع الأقسام",
+    "allInSection": "كل خدمات {{section}}",
+    "prev": "أقسام سابقة",
+    "more": "مزيد من الأقسام"
+  },
+  "currency": {
+    "label": "عملة الأسعار"
+  },
+  "cartBadge": {
+    "label": "السلة",
+    "withCount_zero": "السلة — {{count}} خدمات",
+    "withCount_one": "السلة — {{count}} خدمات",
+    "withCount_two": "السلة — {{count}} خدمات",
+    "withCount_few": "السلة — {{count}} خدمات",
+    "withCount_many": "السلة — {{count}} خدمات",
+    "withCount_other": "السلة — {{count}} خدمات"
+  },
+  "auth": {
+    "loginTitle": "سجّل دخولك أولاً",
+    "loginMessage": "سجّل دخولك بديسكورد أو Google لإكمال الطلب ومتابعة طلباتك",
+    "loginWithDiscord": "تسجيل الدخول عبر ديسكورد",
+    "loginWithGoogle": "الدخول عبر Google",
+    "loginFirstOrder": "سجّل دخول بديسكورد أولاً لإكمال الطلب"
+  },
+  "maintenance": {
+    "title": "الموقع تحت الصيانة",
+    "message": "نقوم حالياً ببعض التحسينات — سنعود قريباً بشكل أفضل. شكراً لصبركم.",
+    "discordCta": "تابعنا على ديسكورد"
+  },
+  "footer": {
+    "tagline": "استوديو خدمات رقمية احترافية — برمجة، تصميم، وحلول متكاملة من الفكرة إلى التسليم النهائي.",
+    "discordServer": "سيرفر الديسكورد",
+    "quickLinksTitle": "روابط سريعة",
+    "links": {
+      "categories": "أقسام الخدمات",
+      "portfolio": "أعمالنا السابقة"
+    },
+    "policiesTitle": "السياسات القانونية",
+    "policies": {
+      "terms": "شروط الخدمة",
+      "refund": "سياسة الاسترجاع",
+      "privacy": "سياسة الخصوصية",
+      "acceptableUse": "سياسة الاستخدام المقبول",
+      "support": "سياسة الخدمة والدعم",
+      "cookies": "سياسة ملفات تعريف الارتباط"
+    },
+    "followTitle": "تابعنا",
+    "social": {
+      "discord": "ديسكورد",
+      "instagram": "انستغرام",
+      "twitter": "تويتر",
+      "youtube": "يوتيوب",
+      "tiktok": "تيك توك"
+    },
+    "comingSoon": "قريباً على جميع المنصات",
+    "responseTime": "وقت الاستجابة المتوقع: {{time}}",
+    "responseTimeDefault": "24 - 48 ساعة",
+    "copyright": "© {{year}} {{siteName}} — جميع الحقوق محفوظة",
+    "madeWith": "صُنع بشغف"
+  },
+  "stock": {
+    "soldOut": "نفذت الكمية",
+    "left_zero": "متبقي {{count}} فقط",
+    "left_one": "متبقي قطعة أخيرة فقط",
+    "left_two": "متبقي {{count}} فقط",
+    "left_few": "متبقي {{count}} فقط",
+    "left_many": "متبقي {{count}} فقط",
+    "left_other": "متبقي {{count}} فقط"
+  },
+  "availability": {
+    "available": "متاح",
+    "unavailable": "غير متاح حالياً"
+  },
+  "price": {
+    "onRequest": "حسب الطلب",
+    "startsFrom": "يبدأ من {{amount}}"
+  },
+  "order": {
+    "now": "اطلب الآن"
+  },
+  "cartActions": {
+    "add": "أضف للسلة",
+    "addMore": "أضف المزيد للسلة",
+    "addFailed": "تعذر إضافة الخدمة للسلة",
+    "added": "أُضيفت «{{title}}» إلى السلة ✔"
+  },
+  "sold": {
+    "count_one": "تم البيع مرة واحدة",
+    "count_two": "تم البيع مرتين",
+    "count_few": "تم البيع {{count}} مرة",
+    "count_many": "تم البيع {{count}} مرة",
+    "count_other": "تم البيع {{count}} مرة"
+  },
+  "rating": {
+    "label": "التقييم",
+    "starOf": "{{star}} من 5",
+    "valueOf": "التقييم {{rating}} من 5"
+  },
+  "actions": {
+    "back": "رجوع",
+    "close": "إغلاق",
+    "undo": "تراجع",
+    "closeNotification": "إغلاق الإشعار"
+  },
+  "quantity": {
+    "label": "الكمية",
+    "decrease": "إنقاص الكمية",
+    "increase": "زيادة الكمية"
+  },
+  "loading": "جارٍ التحميل…",
+  "chat": {
+    "system": {
+      "orderReceived": "استلمنا طلبك {{orderNumber}} — {{label}}.\nسيتواصل معك فريقنا هنا لتنسيق التفاصيل والتسليم. اكتب رسالتك في أي وقت.",
+      "orderReceivedAmount": "استلمنا طلبك {{orderNumber}} — {{label}} بقيمة {{amount}} {{currency}}.\nسيتواصل معك فريقنا هنا لتنسيق التفاصيل والتسليم. اكتب رسالتك في أي وقت.",
+      "paymentConfirmed": "✅ تم تأكيد الدفع للطلب {{orderNumber}} عبر Stripe — سيبدأ فريقنا العمل على طلبك.",
+      "generic": "رسالة من النظام"
+    },
+    "orderConversation": "طلب {{number}}",
+    "supportConversation": "محادثة دعم",
+    "closed": "مغلقة",
+    "team": "الفريق",
+    "loadFailed": "تعذّر تحميل المحادثة",
+    "sendFailed": "تعذّر إرسال الرسالة",
+    "openFailed": "تعذّر فتح المحادثة",
+    "conversation": "محادثة",
+    "yourConversations": "محادثاتك",
+    "empty": "ما في محادثات بعد — ابدأ محادثة مع فريقنا وسنرد عليك بأسرع وقت.",
+    "newSupport": "محادثة جديدة مع الدعم",
+    "closedNotice": "هذه المحادثة مغلقة — افتح محادثة دعم جديدة إذا احتجت مساعدة.",
+    "inputPlaceholder": "اكتب رسالتك…",
+    "send": "إرسال",
+    "openWidget": "فتح المحادثة",
+    "closeWidget": "إغلاق المحادثة"
+  }
+}

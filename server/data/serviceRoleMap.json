@@ -1,0 +1,29 @@
+{
+  "comment": "Service → Discord role mapping used by scripts/syncDiscordServiceRoles.js. Matching order: serviceId → slug → category+title → unique exact title. Entries sharing the same title with different roleIds are AMBIGUOUS and are never applied until disambiguated here with an explicit slug or serviceId. Nitro/Steam entries have no matching service in MongoDB yet — they stay listed for the day those services are created.",
+  "mappings": [
+    { "title": "نيترو شهر حساب جديد", "roleId": "1525595310536265728" },
+    { "title": "نيترو 3 اشهر حساب جديد", "roleId": "1525595311131726004" },
+    { "title": "نيترو شهر", "roleId": "1525247829440856094" },
+    { "title": "نيترو سنة", "roleId": "1525247830317465701" },
+    { "title": "ألعاب ستيم", "roleId": "1525247792920924311" },
+    { "title": "موشن جرافيك وإنترو افتر إفكت", "roleId": "1525247828639744163" },
+    { "title": "تصميم شعارات وهويات بصرية", "roleId": "1525247794049323068" },
+    { "title": "تصميم وبرمجة مواقع احترافية", "roleId": "1525247346722472028" },
+    { "title": "تصميم وبرمجة مواقع احترافية", "roleId": "1525246389720846497" },
+    { "title": "إنشاء سيرفر FiveM كامل من الصفر", "roleId": "1525247347678904522" },
+    { "title": "إصلاح مشاكل السيرفرات والبرمجة", "roleId": "1525246390090072195" },
+    { "title": "برمجة سكربتات FiveM", "roleId": "1525246324621049988" },
+    {
+      "title": "تجهيز سيرفر ديسكورد",
+      "roleId": "1525246325547864164",
+      "slug": "full-discord-server-setup",
+      "note": "Explicit slug: the DB title is «تجهيز سيرفر ديسكورد كامل» and this is the only Discord-server-setup service"
+    },
+    {
+      "title": "برمجة بوت ديسكورد",
+      "roleId": "1525150178221490316",
+      "slug": "custom-discord-bot",
+      "note": "Explicit slug: the DB title is «برمجة بوت ديسكورد مخصص» and this is the only Discord-bot service"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.save
+*.pem
+*.key
+*.log
+*.local
+.claude/
+.agents/
+
+# Operational data dumps — exported production ORDERS: Stripe session and
+# paymentIntent ids, customer notes, and the policyAcceptance records that
+# carry IP addresses and user agents. This repo is on GitHub; none of that may
+# ever be pushed. The existing dumps were moved out of the working tree on
+# 2026-08-06 (see the project notes); these rules stay as a backstop in case a script
+# writes a new one here.
+private-backups/
+*-production-*.json
+
+# Claude Code tooling lockfile — not project code.
+skills-lock.json
