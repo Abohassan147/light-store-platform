@@ -4,6 +4,42 @@
 
 Premium Arabic-RTL digital services shop (dark/gold identity), **bilingual (Arabic default / English under `/en`) and multi-currency (USD base with admin-enabled presentment currencies)**. Customers log in with **Discord or Google**, submit real orders (tracked in MongoDB with readable order numbers like `LS-2026-000001`), pay fixed-price services via **Stripe Checkout** (optional), and complete quote services through a **Discord ticket**.
 
+## Screens
+
+Captured while the store was live. It has since been taken offline, so there is no recording of it in use.
+
+| Storefront | Services | Portfolio |
+|---|---|---|
+| ![Storefront home page](docs/screens/home.jpg) | ![Services catalogue](docs/screens/services.jpg) | ![Portfolio page](docs/screens/work.jpg) |
+
+Case study: https://mohamad-slemany.pages.dev/work/light-store
+
+## Architecture
+
+```mermaid
+flowchart LR
+  B["React SPA<br/>Vite, Tailwind"]
+  E["Express server<br/>REST API, SEO rendering"]
+  DB[("MongoDB<br/>Mongoose")]
+  ST["Stripe<br/>checkout, webhooks"]
+  S3[("Amazon S3<br/>media")]
+  D["Discord bot<br/>tickets, roles, log channels"]
+  OA["Discord / Google<br/>OAuth"]
+  B -- "/api" --> E
+  E -- "per-page head tags" --> B
+  E --> DB
+  E --> ST
+  E --> S3
+  E --> D
+  OA --> E
+```
+
+## Tests
+
+`npm test` in `server/` runs 675 tests with Node's built-in runner; 668 pass. The 6 that fail are in
+`test/seoLocaleRoutes.integration.test.js` and failed the same way before this copy was published.
+`npm test` in `client/` runs 300 tests; all pass.
+
 ## Tech stack
 
 - **Frontend** (`client/`): React 18 + Vite 5, Tailwind CSS 3, React Router 6, Axios, Framer Motion, Iconify
